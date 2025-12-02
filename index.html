@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Joel Lertua Coico">
+    <meta name="description" content="Secure and customizable password generator. Create strong passwords with uppercase, lowercase, numbers, and symbols.">
+    <meta name="keywords" content="password generator, secure password, random password, security tool">
+    <meta property="og:title" content="Password Generator">
+    <meta property="og:description" content="Generate secure and strong passwords instantly.">
+    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+    <link rel="stylesheet" href="/styles/responsive.css">
+</head>
+
+<body>
+    <header>
+        <h1>Password </br> Generator</h1>
+    </header>
+    <main>
+        <section class="generator-container">
+            <section class="generator-wrapper">
+                <div class="generator-wrapper-box">
+                    <span>1a4Txe3m*%Qm^vdXs!</span>
+                    <button id="generate-btn" aria-label="Generate Password">🐬</button>
+                </div>
+                <div class="generator-wrapper-copy">
+                    <p>Copy password _</p>
+                    <button aria-label="Copy Password">👍</button>
+                </div>
+            </section>
+            <section class="options-wrapper">
+                <div class="options-wrapper-pgbcontainer">
+                    <input type="range" name="lenght-chars" id="lenght-chars" min="0" max="20" value="8" aria-label="Password Length">
+                    <span id="rangeValue">8</span>
+                </div>
+                <section class="options-wrapper-box">
+                    <label for="uppercase-letters" class="options-wrapper-container">
+                        Uppercase Letters
+                        <input type="checkbox" name="uppercase letters" id="uppercase-letters">
+                    </label>
+                    <label for="lowercase-letters" class="options-wrapper-container">
+                        Lowercase Letters
+                        <input type="checkbox" name="lowercase letters" id="lowercase-letters">
+                    </label>
+                    <label for="numbers" class="options-wrapper-container">
+                        Numbers
+                        <input type="checkbox" name="numbers" id="numbers">
+                    </label>
+                    <label for="symbols" class="options-wrapper-container">
+                        Symbols
+                        <input type="checkbox" name="symbols" id="symbols">
+                    </label>
+                </section>
+
+            </section>
+        </section>
+        <section class="history-container">
+            <h2>Password History</h2>
+            <ul class="history-wrapper" id="history-wrapper">
+            </ul>
+            <p id="clear-history" style="cursor: pointer;">Clear history</p>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="/js/script.js" type="module"></script>
+</body>
+
+</html>
